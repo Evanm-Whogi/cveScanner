@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2024"
 description = "Find vulnerable and outdated dependencies (npm, pnpm, yarn, cargo, composer, Docker), fix them and open PRs"
 readme = "README.md"
+license = "MIT"
+repository = "https://github.com/Evanm-Whogi/cveScanner"
+publish = false # GitHub releases only, not crates.io
 
 [dependencies]
 anyhow = "1.0.105"

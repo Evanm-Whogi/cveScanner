@@ -31,7 +31,9 @@ $ cvescan -r ~/projects --severity high
 
 ## Install
 
-Requires Rust 1.85+ (edition 2024).
+Download a prebuilt binary for Linux, macOS or Windows from [Releases](https://github.com/Evanm-Whogi/cveScanner/releases), unpack it and put `cvescan` on your `PATH`.
+
+Or build from source (requires Rust 1.85+, edition 2024):
 
 ```sh
 git clone https://github.com/Evanm-Whogi/cveScanner && cd cveScanner
